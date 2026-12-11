@@ -1,0 +1,221 @@
+{
+  "titulo": "Planos Isidro Alexander",
+  "subtitulo": "Cabaña tipo A con lucarna continua · 6.80 m de ancho, dos niveles",
+  "revision": "Revisión 31 · 28 nov 2026",
+  "nota": "Anteproyecto coordinado, no ejecutivo. Estructura, gas, cableado y equipos deben validarse antes de construir.",
+  "repositorio": "https://github.com/alex-riky/planos-isidro-alexander",
+  "modelos": [
+    {
+      "id": "planta-baja",
+      "titulo": "Planta baja",
+      "archivo": "web/modelos/planta-baja.glb",
+      "portada": "web/modelos/planta-baja.webp"
+    },
+    {
+      "id": "dos-plantas",
+      "titulo": "Dos niveles, sin techo",
+      "archivo": "web/modelos/dos-plantas.glb",
+      "portada": "web/modelos/dos-plantas.webp"
+    },
+    {
+      "id": "completo",
+      "titulo": "Cabaña completa",
+      "archivo": "web/modelos/completo.glb",
+      "portada": "web/modelos/completo.webp"
+    },
+    {
+      "id": "instalaciones",
+      "titulo": "Instalaciones",
+      "archivo": "web/modelos/instalaciones.glb",
+      "portada": "web/modelos/instalaciones.webp"
+    }
+  ],
+  "planos": [
+    {
+      "titulo": "Planos completos actualizados",
+      "archivo": "01_Lucarna_continua/REV31/Cabana_planos_actualizados_REV31.pdf",
+      "detalle": "Juego completo · 75 páginas · PDF 9.7 MB"
+    },
+    {
+      "titulo": "Arquitectura",
+      "archivo": "01_Lucarna_continua/REV31/laminas/Arquitectura_REV31.pdf",
+      "detalle": "8 páginas · PDF 0.2 MB"
+    },
+    {
+      "titulo": "Instalaciones",
+      "archivo": "01_Lucarna_continua/REV31/laminas/Planos_instalaciones_rev31.pdf",
+      "detalle": "Electricidad, agua, sanitario y pluvial · 11 páginas · PDF 1.3 MB"
+    },
+    {
+      "titulo": "Láminas complementarias",
+      "archivo": "01_Lucarna_continua/REV31/laminas/Laminas_complementarias_REV31.pdf",
+      "detalle": "5 páginas · PDF 0.6 MB"
+    },
+    {
+      "titulo": "Respaldo de energía y gas",
+      "archivo": "01_Lucarna_continua/REV31/laminas/Respaldo_vivienda_y_gas_REV31.pdf",
+      "detalle": "4 páginas · PDF 0.5 MB"
+    },
+    {
+      "titulo": "Soporte de TV y mueble",
+      "archivo": "01_Lucarna_continua/REV31/laminas/TV_soporte_y_mueble_REV31.pdf",
+      "detalle": "2 páginas · PDF 0.3 MB"
+    },
+    {
+      "titulo": "Control de luz principal (three-way)",
+      "archivo": "01_Lucarna_continua/REV31/laminas/Control_principal_three_way.pdf",
+      "detalle": "1 páginas · PDF 4 KB"
+    }
+  ],
+  "fotos": [
+    {
+      "titulo": "Primera planta",
+      "archivo": "01_Lucarna_continua/REV31/vistas/01_Primera_planta.jpg"
+    },
+    {
+      "titulo": "Dos plantas sin techo",
+      "archivo": "01_Lucarna_continua/REV31/vistas/02_Dos_plantas_sin_techo.jpg"
+    },
+    {
+      "titulo": "Completo",
+      "archivo": "01_Lucarna_continua/REV31/vistas/03_Completo.jpg"
+    },
+    {
+      "titulo": "Planta alta",
+      "archivo": "01_Lucarna_continua/REV31/vistas/04_Planta_alta.jpg"
+    },
+    {
+      "titulo": "Posterior",
+      "archivo": "01_Lucarna_continua/REV31/vistas/05_Posterior.jpg"
+    },
+    {
+      "titulo": "Frente izquierdo",
+      "archivo": "01_Lucarna_continua/REV31/vistas/06_Frente_izquierdo.jpg"
+    },
+    {
+      "titulo": "Posterior derecho",
+      "archivo": "01_Lucarna_continua/REV31/vistas/07_Posterior_derecho.jpg"
+    },
+    {
+      "titulo": "Lateral lucarna",
+      "archivo": "01_Lucarna_continua/REV31/vistas/08_Lateral_lucarna.jpg"
+    },
+    {
+      "titulo": "Lateral cocina",
+      "archivo": "01_Lucarna_continua/REV31/vistas/09_Lateral_cocina.jpg"
+    },
+    {
+      "titulo": "Interior cocina",
+      "archivo": "01_Lucarna_continua/REV31/vistas/10_Interior_cocina.jpg"
+    },
+    {
+      "titulo": "Interior sala",
+      "archivo": "01_Lucarna_continua/REV31/vistas/11_Interior_sala.jpg"
+    },
+    {
+      "titulo": "Interior principal",
+      "archivo": "01_Lucarna_continua/REV31/vistas/12_Interior_principal.jpg"
+    },
+    {
+      "titulo": "Interior estudio",
+      "archivo": "01_Lucarna_continua/REV31/vistas/13_Interior_estudio.jpg"
+    },
+    {
+      "titulo": "Interior bano",
+      "archivo": "01_Lucarna_continua/REV31/vistas/14_Interior_bano.jpg"
+    },
+    {
+      "titulo": "Aerea planta baja",
+      "archivo": "01_Lucarna_continua/REV31/vistas/15_Aerea_planta_baja.jpg"
+    },
+    {
+      "titulo": "Aerea planta alta",
+      "archivo": "01_Lucarna_continua/REV31/vistas/16_Aerea_planta_alta.jpg"
+    },
+    {
+      "titulo": "Aerea completa",
+      "archivo": "01_Lucarna_continua/REV31/vistas/17_Aerea_completa.jpg"
+    },
+    {
+      "titulo": "Guardado frontal derecho",
+      "archivo": "01_Lucarna_continua/REV31/vistas/18_Guardado_frontal_derecho.jpg"
+    },
+    {
+      "titulo": "Acceso estudio",
+      "archivo": "01_Lucarna_continua/REV31/vistas/19_Acceso_estudio.jpg"
+    },
+    {
+      "titulo": "Sofas terraza",
+      "archivo": "01_Lucarna_continua/REV31/vistas/20_Sofas_terraza.jpg"
+    },
+    {
+      "titulo": "TV y multimedia",
+      "archivo": "01_Lucarna_continua/REV31/vistas/21_TV_y_multimedia.jpg"
+    },
+    {
+      "titulo": "Respaldo vivienda",
+      "archivo": "01_Lucarna_continua/REV31/vistas/22_Respaldo_vivienda.jpg"
+    },
+    {
+      "titulo": "Privacidad exterior",
+      "archivo": "01_Lucarna_continua/REV31/vistas/23_Privacidad_exterior.jpg"
+    },
+    {
+      "titulo": "Privacidad interior",
+      "archivo": "01_Lucarna_continua/REV31/vistas/24_Privacidad_interior.jpg"
+    },
+    {
+      "titulo": "Ubicacion respaldo",
+      "archivo": "01_Lucarna_continua/REV31/vistas/25_Ubicacion_respaldo.jpg"
+    },
+    {
+      "titulo": "TV lateral",
+      "archivo": "01_Lucarna_continua/REV31/vistas/26_TV_lateral.jpg"
+    },
+    {
+      "titulo": "TV perfil",
+      "archivo": "01_Lucarna_continua/REV31/vistas/27_TV_perfil.jpg"
+    },
+    {
+      "titulo": "Gas ubicacion",
+      "archivo": "01_Lucarna_continua/REV31/vistas/28_Gas_ubicacion.jpg"
+    },
+    {
+      "titulo": "Oculto",
+      "archivo": "01_Lucarna_continua/REV31/vistas/AGUA01_Oculto.jpg"
+    },
+    {
+      "titulo": "Mantenimiento",
+      "archivo": "01_Lucarna_continua/REV31/vistas/AGUA02_Mantenimiento.jpg"
+    },
+    {
+      "titulo": "Posterior",
+      "archivo": "01_Lucarna_continua/REV31/vistas/AGUA03_Posterior.jpg"
+    },
+    {
+      "titulo": "Estructura propuesta",
+      "archivo": "01_Lucarna_continua/REV31/vistas/ES01_Estructura_propuesta.jpg"
+    },
+    {
+      "titulo": "Electricidad",
+      "archivo": "01_Lucarna_continua/REV31/vistas/MEP01_Electricidad.jpg"
+    },
+    {
+      "titulo": "Agua",
+      "archivo": "01_Lucarna_continua/REV31/vistas/MEP02_Agua.jpg"
+    },
+    {
+      "titulo": "Sanitario",
+      "archivo": "01_Lucarna_continua/REV31/vistas/MEP03_Sanitario.jpg"
+    },
+    {
+      "titulo": "Pluvial",
+      "archivo": "01_Lucarna_continua/REV31/vistas/MEP04_Pluvial.jpg"
+    },
+    {
+      "titulo": "Coordinadas",
+      "archivo": "01_Lucarna_continua/REV31/vistas/MEP05_Coordinadas.jpg"
+    }
+  ],
+  "video": "01_Lucarna_continua/REV31/Cabana_recorrido_y_vistas_REV31.mp4"
+}

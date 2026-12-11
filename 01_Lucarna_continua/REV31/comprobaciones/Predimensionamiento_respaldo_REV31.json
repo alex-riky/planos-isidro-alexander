@@ -1,0 +1,73 @@
+{
+  "revision": 31,
+  "hypotheses": [
+    [
+      "Refrigeradora eficiente",
+      0.1,
+      12
+    ],
+    [
+      "Iluminación LED",
+      0.072,
+      6
+    ],
+    [
+      "Internet y router",
+      0.02,
+      24
+    ],
+    [
+      "Televisión",
+      0.1,
+      5
+    ],
+    [
+      "PlayStation",
+      0.22,
+      3
+    ],
+    [
+      "Computadoras",
+      0.13,
+      5
+    ],
+    [
+      "Bomba de agua",
+      0.75,
+      0.6
+    ],
+    [
+      "Lavadora sin secado térmico",
+      0.5,
+      1
+    ],
+    [
+      "Microondas",
+      1.2,
+      0.25
+    ],
+    [
+      "Cortinas",
+      0.12,
+      0.1
+    ],
+    [
+      "Otros y cargadores",
+      0.2,
+      5
+    ]
+  ],
+  "other_hot_water_kwh_day": 8,
+  "subtotal_ac_kwh_day": 14.184,
+  "contingency_factor": 1.25,
+  "computed_design_ac_kwh_day": 17.73,
+  "adopted_design_ac_kwh_day": 18,
+  "nominal_battery_kwh": 38.4,
+  "soc_window": 0.8,
+  "aging_factor": 0.8,
+  "inverter_efficiency": 0.9,
+  "inverter_idle_equivalent_kwh_day": 1.44,
+  "conservative_available_ac_kwh": 20.6784,
+  "margin_to_adopted_kwh": 2.6784,
+  "status": "Hipótesis a validar con inventario y medición; no garantía de24h"
+}

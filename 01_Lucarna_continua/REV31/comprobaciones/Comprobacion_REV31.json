@@ -1,0 +1,346 @@
+{
+  "revision": 31,
+  "scope": "Comprobaciones limitadas de geometría y coherencia. No proyecto estructural, de gas o eléctrico; no garantiza autonomía ni aprueba recinto de baterías.",
+  "checks": [
+    {
+      "item": "Ocho módulos de referencia",
+      "ok": true,
+      "detail": [
+        "BAT1 módulo4.8kWh",
+        "BAT2 módulo4.8kWh",
+        "BAT3 módulo4.8kWh",
+        "BAT4 módulo4.8kWh",
+        "BAT5 módulo4.8kWh",
+        "BAT6 módulo4.8kWh",
+        "BAT7 módulo4.8kWh",
+        "BAT8 módulo4.8kWh"
+      ]
+    },
+    {
+      "item": "Capacidad nominal aritmética",
+      "ok": true,
+      "detail": {
+        "revision": 30,
+        "target_hours": 24,
+        "scenario": "Cocina a gas, agua caliente eléctrica de consumo supuesto; aparatos reales pendientes",
+        "loads": "Todos los circuitos de vivienda C1-C10, dentro de potencia y energía disponibles",
+        "charging": "Red eléctrica, sin paneles solares",
+        "nominal_kwh": 38.4,
+        "module_count": 8,
+        "reference_module_kwh": 4.8,
+        "reference_module_dimensions_mm": [
+          442,
+          420,
+          161
+        ],
+        "reference_module_weight_kg": 39.7,
+        "battery_total_weight_kg": 317.6,
+        "inverter_continuous_kw_proposed": 12,
+        "inverter_type": "Inversor/cargador con transferencia y aislamiento de red; tensión/fases por verificar. No equipo seleccionado.",
+        "estimated_daily_ac_kwh": 18.0,
+        "soc_window_assumed": 0.8,
+        "aging_factor_assumed": 0.8,
+        "inverter_efficiency_assumed": 0.9,
+        "standby_kwh_day_assumed": 1.44,
+        "conservative_available_ac_kwh": 20.6784,
+        "nominal_cabinet_m": [
+          1.0,
+          1.2,
+          2.9
+        ],
+        "bounds_m": {
+          "x": [
+            0.1,
+            1.1
+          ],
+          "y": [
+            -1.3,
+            -0.1
+          ],
+          "z": [
+            0.1,
+            2.9
+          ]
+        },
+        "gap_to_main_roof_foot_m": null,
+        "location": "Parte eléctrica de1.20m dentro de huella total anterior1.80x1.00 en terraza frontal izquierda; gas ocupa los otros0.60m. SOLO ESTUDIO ESPACIAL, ubicación conjunta no aprobada.",
+        "environment": "Referencia de módulo IP20: exige ambiente interior seco, sin condensación, dentro de recinto protegido. Envolvente, clima y ventilación deben aprobarse por proveedor; no exposición directa.",
+        "expansion": "Ocho módulos activos de referencia. Ampliar si el consumo medido supera el presupuesto o hay secadora eléctrica, aire acondicionado o mayor calentamiento.",
+        "electric_scenario": "Escenario de trabajo18kWh AC/día con cocina a gas y hasta8kWh/día presupuestados para agua caliente. Validar calentador, lavadora/secadora y simultaneidad. Potencia y demanda reales pueden exigir otro sistema.",
+        "source": "https://en.pylontech.com.cn/products/c23/134.html",
+        "status": "Predimensionamiento por hipótesis, no garantía de24h ni proyecto de instalación.",
+        "enclosure_profile": "Fondo bajo x.10:H.90; frente x1.10:H2.90. Ambiente interior seco controlado; gabinete y aprobación de fabricante Q.",
+        "safety_status": "Se representa reparto de espacios pedido por usuario. No se demuestra cumplimiento de separación de gas y electricidad. Proveedor de batería, instalador de gas y autoridad deben aprobarlo; si no, separar ubicaciones. División gráfica no acredita resistencia al fuego ni estanqueidad ni ventilación adecuada."
+      }
+    },
+    {
+      "item": "Módulos dentro del perfil del recinto",
+      "ok": true,
+      "detail": [
+        {
+          "name": "BAT1 módulo4.8kWh",
+          "minimum_geometric_gap_m": 1.539000016450882
+        },
+        {
+          "name": "BAT2 módulo4.8kWh",
+          "minimum_geometric_gap_m": 1.3590000092983245
+        },
+        {
+          "name": "BAT3 módulo4.8kWh",
+          "minimum_geometric_gap_m": 1.1790000319480896
+        },
+        {
+          "name": "BAT4 módulo4.8kWh",
+          "minimum_geometric_gap_m": 0.9990000247955322
+        },
+        {
+          "name": "BAT5 módulo4.8kWh",
+          "minimum_geometric_gap_m": 0.8190000176429748
+        },
+        {
+          "name": "BAT6 módulo4.8kWh",
+          "minimum_geometric_gap_m": 0.6390000104904174
+        },
+        {
+          "name": "BAT7 módulo4.8kWh",
+          "minimum_geometric_gap_m": 0.45900006294250484
+        },
+        {
+          "name": "BAT8 módulo4.8kWh",
+          "minimum_geometric_gap_m": 0.2789999961853027
+        }
+      ]
+    },
+    {
+      "item": "Guardado en extremo derecho de terraza frontal",
+      "ok": true,
+      "detail": {
+        "min": [
+          5.050000190734863,
+          -1.899999976158142,
+          0.0
+        ],
+        "max": [
+          6.050000190734863,
+          -0.09999994933605194,
+          2.5999999046325684
+        ]
+      }
+    },
+    {
+      "item": "Respaldo en huella anterior de guardado",
+      "ok": true,
+      "detail": {
+        "x": [
+          0.1,
+          1.1
+        ],
+        "y": [
+          -1.3,
+          -0.1
+        ],
+        "z": [
+          0.1,
+          2.9
+        ]
+      }
+    },
+    {
+      "item": "Solo reparto espacial0.60 y1.20 sin aprobación técnica",
+      "ok": true,
+      "detail": {
+        "total_length_m": 1.8,
+        "depth_m": 1.0,
+        "gas_length_m": 0.6,
+        "electrical_length_m": 1.2,
+        "status": "Reparto de espacio conceptual solicitado, no aprobación de gas junto a baterías"
+      }
+    },
+    {
+      "item": "CL1 separado del giro nominal D1",
+      "ok": true,
+      "detail": {
+        "nominal_gap_m": 0.20000019073486364,
+        "status": "Holgura de modelo; carpintería y tolerancias por confirmar"
+      }
+    },
+    {
+      "item": "Clóset alto sigue alineado a gradas",
+      "ok": true,
+      "detail": {
+        "min": [
+          4.84999942779541,
+          6.650000095367432,
+          2.799999952316284
+        ],
+        "max": [
+          5.449999809265137,
+          7.849999904632568,
+          4.800000190734863
+        ]
+      }
+    },
+    {
+      "item": "Entrada de red hasta INV1",
+      "ok": true,
+      "detail": [
+        [
+          6.8,
+          0.35,
+          1.4
+        ],
+        [
+          6.8,
+          0.35,
+          -0.15
+        ],
+        [
+          6.8,
+          -0.25,
+          -0.15
+        ],
+        [
+          0.85,
+          -0.25,
+          -0.15
+        ],
+        [
+          0.85,
+          -0.4,
+          -0.15
+        ],
+        [
+          0.85,
+          -0.4,
+          1.1
+        ]
+      ]
+    },
+    {
+      "item": "Salida respaldada hasta TE1",
+      "ok": true,
+      "detail": [
+        [
+          0.85,
+          -0.4,
+          1.1
+        ],
+        [
+          0.85,
+          -0.4,
+          -0.2
+        ],
+        [
+          0.85,
+          -0.25,
+          -0.2
+        ],
+        [
+          4.9,
+          -0.25,
+          -0.2
+        ],
+        [
+          4.9,
+          0.35,
+          -0.2
+        ],
+        [
+          4.9,
+          0.35,
+          1.4
+        ]
+      ]
+    },
+    {
+      "item": "Bomba desde tablero general",
+      "ok": true,
+      "detail": [
+        4.9,
+        0.35,
+        1.4
+      ]
+    },
+    {
+      "item": "Mueble con nuevo fondo bajo faldón",
+      "ok": true,
+      "detail": {
+        "rear_x": 0.20000004768371582,
+        "front_x": 0.9500000476837158,
+        "depth": 0.75
+      }
+    },
+    {
+      "item": "TV no apoyada sobre tablero",
+      "ok": true,
+      "detail": {
+        "screen_bottom": 0.8799999952316284,
+        "cabinet_top": 0.6499999761581421,
+        "vertical_gap": 0.23000001907348633
+      }
+    },
+    {
+      "item": "Se retira bastidor grande de TV",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "item": "Brazo articulado compacto de dos tramos",
+      "ok": true,
+      "detail": "Dos brazos a distinta altura, con dos tramos cada uno; herrajes de referencia Q"
+    },
+    {
+      "item": "Nicho posterior abierto",
+      "ok": true,
+      "detail": "Ventilación final según consola"
+    },
+    {
+      "item": "Presupuesto de24h bajo hipótesis",
+      "ok": true,
+      "detail": {
+        "available_conservative_ac_kwh": 20.6784,
+        "assumed_daily_ac_kwh": 18,
+        "not_guaranteed": "Requiere medición, estado de carga, temperatura y equipo real"
+      }
+    }
+  ],
+  "scenes": [
+    "01_Primera_planta",
+    "02_Dos_plantas_sin_techo",
+    "03_Completo",
+    "04_Planta_alta",
+    "05_Posterior",
+    "06_Frente_izquierdo",
+    "07_Posterior_derecho",
+    "08_Lateral_lucarna",
+    "09_Lateral_cocina",
+    "10_Interior_cocina",
+    "11_Interior_sala",
+    "12_Interior_principal",
+    "13_Interior_estudio",
+    "14_Interior_bano",
+    "15_Aerea_planta_baja",
+    "16_Aerea_planta_alta",
+    "17_Aerea_completa",
+    "18_Guardado_frontal_derecho",
+    "19_Acceso_estudio",
+    "20_Sofas_terraza",
+    "21_TV_y_multimedia",
+    "22_Respaldo_vivienda",
+    "23_Privacidad_exterior",
+    "24_Privacidad_interior",
+    "25_Ubicacion_respaldo",
+    "26_TV_lateral",
+    "27_TV_perfil",
+    "28_Gas_ubicacion",
+    "AGUA01_Oculto",
+    "AGUA02_Mantenimiento",
+    "AGUA03_Posterior",
+    "ES01_Estructura_propuesta",
+    "MEP01_Electricidad",
+    "MEP02_Agua",
+    "MEP03_Sanitario",
+    "MEP04_Pluvial",
+    "MEP05_Coordinadas"
+  ]
+}

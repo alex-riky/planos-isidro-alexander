@@ -1,0 +1,267 @@
+{
+  "revision": 31,
+  "date_local": "2026-11-28",
+  "status": "Anteproyecto actualizado y coordinado; no ejecutivo",
+  "model": "Cabana_modelo_REV31.blend",
+  "pdf_pages": 75,
+  "view_count": 37,
+  "video_seconds": 53.0,
+  "files": {
+    "Cabana_modelo_REV31.blend": {
+      "size_bytes": 11844896,
+      "sha256": "104a15316cc63fd9e4365331721644fd8007b637b7166dd836cf3719e95a92fe"
+    },
+    "Cabana_planos_actualizados_REV31.pdf": {
+      "size_bytes": 9691208,
+      "sha256": "4d4d2998de93e4f762bc0f728e5c2daf28d78f6717ebcab74ea9b1ea8a3b2356"
+    },
+    "Cabana_recorrido_y_vistas_REV31.mp4": {
+      "size_bytes": 1883583,
+      "sha256": "d849879267a5459e91101a76039757666f4f39fc3905f08aca1f454aed602231"
+    },
+    "LEEME_REV31.txt": {
+      "size_bytes": 2662,
+      "sha256": "a6273d4ac713190a2877128959879058c91379c3fa9f6be41385af25dce0d327"
+    },
+    "instalaciones/redes_coordinacion_REV31.json": {
+      "size_bytes": 58552,
+      "sha256": "247304662505dc9f18e386075893978f8a0692887e1904158061caee09dd4afc"
+    },
+    "comprobaciones/Comprobacion_REV31.json": {
+      "size_bytes": 9396,
+      "sha256": "5df4750dd6bb36d982e5dda8430412795a4dc21b38fcc4b8a0b4b8472e880e3c"
+    },
+    "comprobaciones/Predimensionamiento_respaldo_REV31.json": {
+      "size_bytes": 1167,
+      "sha256": "9e861eadbd8aa72ecf22c3f82870a5ea949f0ec4b803b07540907658957cbad6"
+    },
+    "laminas/Arquitectura_REV31.pdf": {
+      "size_bytes": 196153,
+      "sha256": "6e5f91fd19664774dd816aa7ff90f584e4d8257a0601bcf9416d3fc848144e76"
+    },
+    "laminas/Planos_instalaciones_rev31.pdf": {
+      "size_bytes": 1342299,
+      "sha256": "6f3a9250532e886b0099305aa1239b548aa075c115a188f189b5456370c97f2f"
+    },
+    "laminas/Control_principal_three_way.pdf": {
+      "size_bytes": 3859,
+      "sha256": "ea357191cf9710acae8ef0ff0f3ec088fdf9ab3dd923df6370a29ff1e30906e3"
+    },
+    "laminas/Laminas_complementarias_REV31.pdf": {
+      "size_bytes": 635738,
+      "sha256": "1af3c96a57557082e5b7063b3fd3bebe8463e889d253f58b0873ae4dcb55d0c5"
+    },
+    "laminas/Respaldo_vivienda_y_gas_REV31.pdf": {
+      "size_bytes": 458041,
+      "sha256": "4a8bb0a81aa7367b60e06e8d101339850867564e2af62164c638d8584aa82011"
+    },
+    "laminas/TV_soporte_y_mueble_REV31.pdf": {
+      "size_bytes": 333661,
+      "sha256": "0519eccf3614291240a8213fa68d64e19b9f67e5ee329b8a8df9405b38c7257c"
+    },
+    "vistas/01_Primera_planta.jpg": {
+      "size_bytes": 305323,
+      "sha256": "4a1a5563371682bb1ed61c25c73f4f927e358bbc76e33286ba8a4bc183470dba"
+    },
+    "vistas/02_Dos_plantas_sin_techo.jpg": {
+      "size_bytes": 306001,
+      "sha256": "cf0247fab62c88e5247fbbebdb99b5ace3423e65a07fd7c8a3dfd5b0a7e535d3"
+    },
+    "vistas/03_Completo.jpg": {
+      "size_bytes": 251646,
+      "sha256": "4ed5655fe3383d838c87fa33ff9375941b5dcd2b862ed9326a0bf9b6ccbe97c7"
+    },
+    "vistas/04_Planta_alta.jpg": {
+      "size_bytes": 317305,
+      "sha256": "9fda7f20e343e626dd9bb95d92f76936b28ea6aa3a7919a7b48b8464ac98679e"
+    },
+    "vistas/05_Posterior.jpg": {
+      "size_bytes": 258073,
+      "sha256": "aa1800df49ebdfa6816bdae3323013f0d675b11cae9d3b106b7801f65fe51653"
+    },
+    "vistas/06_Frente_izquierdo.jpg": {
+      "size_bytes": 279524,
+      "sha256": "73ed9ee23865b321ba081eceae2ae4556fb02158e7041d713f9a9a988f3dce6c"
+    },
+    "vistas/07_Posterior_derecho.jpg": {
+      "size_bytes": 258228,
+      "sha256": "2724e781cf698597c30d28df3245eea09e5559bc60c69a0bc68a9d1c97b9b1a3"
+    },
+    "vistas/08_Lateral_lucarna.jpg": {
+      "size_bytes": 230135,
+      "sha256": "7ab59fa431e65e5cbcae930b396aa701be75b0c793aacb1c2e29439dcbaa4be1"
+    },
+    "vistas/09_Lateral_cocina.jpg": {
+      "size_bytes": 180872,
+      "sha256": "4ec2e03c17fe7a84567c7c52e4fe3e86189240beef976ae3576e7692060cd9d9"
+    },
+    "vistas/10_Interior_cocina.jpg": {
+      "size_bytes": 301357,
+      "sha256": "aa3105ad87a8e839f73c4e5326a28058af93e7643da6788ec53524fe1a5f5b22"
+    },
+    "vistas/11_Interior_sala.jpg": {
+      "size_bytes": 267228,
+      "sha256": "54b0f56e88f58ff6eafc07c9af62bd973ba57cb4acbb83100fb89a3ebfe06217"
+    },
+    "vistas/12_Interior_principal.jpg": {
+      "size_bytes": 276279,
+      "sha256": "5d9562038f6a2beda8411618951a447dcd6e1c1e554309d888dac0b486b49318"
+    },
+    "vistas/13_Interior_estudio.jpg": {
+      "size_bytes": 249523,
+      "sha256": "7033e3208782d5298e637f209afdaf149c5e3a0b5b2798fa093b141f754ace1d"
+    },
+    "vistas/14_Interior_bano.jpg": {
+      "size_bytes": 242675,
+      "sha256": "914721ebf043c4b135b0a47b77ae7f7da57c9b0939c54de86ffa0db05ac3a90c"
+    },
+    "vistas/15_Aerea_planta_baja.jpg": {
+      "size_bytes": 210534,
+      "sha256": "9b94cc599bda71a085d1394f120d291a2cff4098cbfb5c77783a152aeb9c22d8"
+    },
+    "vistas/16_Aerea_planta_alta.jpg": {
+      "size_bytes": 205854,
+      "sha256": "ec3bbb9466646e9475bf20caed544540a5f3d68057f40a96893a270119648c61"
+    },
+    "vistas/17_Aerea_completa.jpg": {
+      "size_bytes": 164794,
+      "sha256": "c23723068ee47d7401ee2f6ed0e7e29df914d16559a4d8bd5606486b36e6b7ba"
+    },
+    "vistas/18_Guardado_frontal_derecho.jpg": {
+      "size_bytes": 224929,
+      "sha256": "bbce4c458601234f9cd47b755727e262d1821ab4cdd89de6f732029838f84493"
+    },
+    "vistas/19_Acceso_estudio.jpg": {
+      "size_bytes": 213035,
+      "sha256": "b421de64d3c6b9f0cc45de138ceece687648adaa5788e225ae0c42f97123c574"
+    },
+    "vistas/20_Sofas_terraza.jpg": {
+      "size_bytes": 304306,
+      "sha256": "7c5cdf9292cef6e2adf0d5e403a59da044f169b404360c43f249b765f127e955"
+    },
+    "vistas/21_TV_y_multimedia.jpg": {
+      "size_bytes": 264578,
+      "sha256": "4d0515df5ba277dfad9e8587abe73092ae68225e5a46934a7f7618749e8b6eae"
+    },
+    "vistas/22_Respaldo_vivienda.jpg": {
+      "size_bytes": 235644,
+      "sha256": "4cf929b0cf5e5c6940e0883056c16c90c618150ffd9befc4a0e52bffc7bcb300"
+    },
+    "vistas/23_Privacidad_exterior.jpg": {
+      "size_bytes": 251115,
+      "sha256": "5aaf70daeaa978a2f372c08029daee7db32211cc223d300ef286ffcfd1cec537"
+    },
+    "vistas/24_Privacidad_interior.jpg": {
+      "size_bytes": 263038,
+      "sha256": "67a228de259bffbd92030bf243a71fb6ce5a3c4ca7b43cff01bd82ad87f56abc"
+    },
+    "vistas/25_Ubicacion_respaldo.jpg": {
+      "size_bytes": 324717,
+      "sha256": "7e971553d4555f306b32cacc49548171ab3e4103808b7e76caa439b953d0c955"
+    },
+    "vistas/26_TV_lateral.jpg": {
+      "size_bytes": 308427,
+      "sha256": "4d1123351e941567aa79f32148b8427eab97108e277c40c2f4ad3cbdcbb14724"
+    },
+    "vistas/27_TV_perfil.jpg": {
+      "size_bytes": 121349,
+      "sha256": "ac22e030e30d24184176cedaf3b7dd83ba77162f7d7151e5196f18c427c25de4"
+    },
+    "vistas/28_Gas_ubicacion.jpg": {
+      "size_bytes": 339050,
+      "sha256": "e0dfae1319e499ecced486c506b758203cfac3501c8a0f0b36c8447e9bcda6c9"
+    },
+    "vistas/AGUA01_Oculto.jpg": {
+      "size_bytes": 240115,
+      "sha256": "a59fa471e0079c31900ff96bc69123dd3ff90b23433403cbb86a4c9f20523e46"
+    },
+    "vistas/AGUA02_Mantenimiento.jpg": {
+      "size_bytes": 203230,
+      "sha256": "2e2c91285bff988671dc9a01675fe8b84d8a428a96d709cc8e9d6f41f86bcd14"
+    },
+    "vistas/AGUA03_Posterior.jpg": {
+      "size_bytes": 269851,
+      "sha256": "94d3ee75b5a5bbd8a77feea4aebb31beaa7cd4a93dc8b2fe20a25c186c12a462"
+    },
+    "vistas/ES01_Estructura_propuesta.jpg": {
+      "size_bytes": 263405,
+      "sha256": "d6d59d77c13bfe814c702827acc696aeb437a417d9686c7f10c481c940a44fdf"
+    },
+    "vistas/MEP01_Electricidad.jpg": {
+      "size_bytes": 386422,
+      "sha256": "7839dda9030e62cdae4007a874f286e26795772c89276503851dc5ae3a451a1c"
+    },
+    "vistas/MEP02_Agua.jpg": {
+      "size_bytes": 348144,
+      "sha256": "f279a0325bed38d07b00af09eecaa5b4e7eaaf5815c88df50f2371902d032df1"
+    },
+    "vistas/MEP03_Sanitario.jpg": {
+      "size_bytes": 313943,
+      "sha256": "7801c6ab4affd7c626dfe9f1d467e81d65ae9d4413546e4a531a80342482a4be"
+    },
+    "vistas/MEP04_Pluvial.jpg": {
+      "size_bytes": 290821,
+      "sha256": "d411052a4337dd8b690d850889812b8e2a42686a328dcc2f651bb1bfe2751312"
+    },
+    "vistas/MEP05_Coordinadas.jpg": {
+      "size_bytes": 529846,
+      "sha256": "d17b47a2f3a60e9d1ddf636f4a3f4346fe5cc8c6f0ff82683e5896454d7511b1"
+    },
+    "fuentes_REV31/restaurar_detalle.py": {
+      "size_bytes": 24979,
+      "sha256": "eb5651321cf8d90cf5d91dffa67b1a4447a7708e7951354c6a024cd73ba11fa7"
+    },
+    "fuentes_REV31/respaldo_y_tv_pdf.py": {
+      "size_bytes": 11281,
+      "sha256": "68d06b0cc83632229d264887489974e6a076cc3b602c2bfd4a67e1b7adb51c64"
+    },
+    "fuentes_REV31/montar_entrega.py": {
+      "size_bytes": 5864,
+      "sha256": "f67fd68a59a28a0d22dccf3ba9d843c77b5d20bcf29536a0a97bfadc36820bfc"
+    },
+    "fuentes_REV31/documentar_revision.py": {
+      "size_bytes": 8244,
+      "sha256": "9bd7f4bccdb19047d10e646fa6bdafa01858cd8d4555981785201a5a0976f85f"
+    },
+    "fuentes_REV31/verificar_revision.py": {
+      "size_bytes": 7609,
+      "sha256": "6a4aa8fc98df71cbd75a2afaae4191e7b1708370066ba761472dcd28f2e2e8b6"
+    },
+    "fuentes_REV31/actualizar_modelo.py": {
+      "size_bytes": 5917,
+      "sha256": "f2342c8be0b326be7fea17ce8fcfbd7c2c0171a2c7ed83006383003bf9bedffa"
+    },
+    "fuentes_REV31/dibujar_control.py": {
+      "size_bytes": 3396,
+      "sha256": "f43955add2d8eb1588aead22aeca1ddeba9d795bf7dec31214e9bf70507ff3fb"
+    },
+    "fuentes_REV31/empaquetar_entrega.py": {
+      "size_bytes": 3204,
+      "sha256": "850718ef01ee79a7acd9a8894b6b48ffe62dc0c4a0c7d9540de3b42dd69db8ca"
+    },
+    "fuentes_REV31/renderizar_vistas.py": {
+      "size_bytes": 3646,
+      "sha256": "698caa284be011a94327c76dd31f84d851e63e300702a6a77c1ce845f3da4b2d"
+    },
+    "fuentes_REV31/planta_baja_detallada.py": {
+      "size_bytes": 5756,
+      "sha256": "4bf88ba6bafe58a6a2f8e9e081e19fc9c94f2bbcf9f874038853bafe070a0148"
+    },
+    "fuentes_REV31/renderizar_orbita.py": {
+      "size_bytes": 1075,
+      "sha256": "2787ff9de148ca349d6f636045b081c795d13fae7ae34f24b6877b320cd36e7d"
+    },
+    "fuentes_REV31/generar_mep.py": {
+      "size_bytes": 13306,
+      "sha256": "75faa29f16ad375eb9776e7e5250da08ec3263083cdaf75da8ddde3ee52a28ac"
+    },
+    "fuentes_REV31/ajustar_documentacion.py": {
+      "size_bytes": 4559,
+      "sha256": "40c0f50bacef2f32cc18c4b73d57c42ebff4885dfd23d31c2ce705231466c38b"
+    },
+    "fuentes_REV31/crear_video.py": {
+      "size_bytes": 2973,
+      "sha256": "3f0b5534d9b0bbedf46dfb1c21b2514806d73f59f8a396b6a6a0335a9675d481"
+    }
+  }
+}
