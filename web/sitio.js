@@ -73,7 +73,7 @@ function vacio(texto, nota) {
 }
 
 function mostrarVersion(v) {
-  document.querySelectorAll('.version').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === v.id)));
+  $('#selector-version').value = v.id;
   $('#subtitulo').textContent = v.subtitulo;
   $('#revision').textContent = v.revision || '';
   $('#revision').hidden = !v.revision;
@@ -121,11 +121,10 @@ function mostrarVersion(v) {
     $('#video').removeAttribute('src');
     if ($('#tab-video').getAttribute('aria-selected') === 'true') pestana('modelo');
   }
-  if (v.id !== 'principal') history.replaceState(null, '', '#' + v.id);
 }
 
 async function iniciar() {
-  const datos = await (await fetch('web/proyecto.json', { cache: 'no-store' })).json();
+  const datos = await (await fetch('web/proyecto.json?v=3', { cache: 'no-store' })).json();
   document.title = datos.titulo + ' · Visor';
   $('#titulo').textContent = datos.titulo;
   $('#nota').textContent = datos.nota;
@@ -133,18 +132,16 @@ async function iniciar() {
   const versiones = datos.versiones || [datos];
   if (versiones.length > 1) {
     $('#versiones').hidden = false;
-    for (const v of versiones) {
-      const b = document.createElement('button');
-      b.className = 'version';
-      b.dataset.id = v.id;
-      b.innerHTML = '<b></b><small></small>';
-      b.querySelector('b').textContent = v.titulo;
-      b.querySelector('small').textContent = v.etiqueta || '';
-      b.onclick = () => mostrarVersion(v);
-      $('#versiones').append(b);
-    }
+    const selector = $('#selector-version');
+    for (const v of versiones) selector.add(new Option(v.titulo, v.id));
+    selector.addEventListener('change', () => {
+      history.replaceState(null, '', '#' + selector.value);
+      mostrarVersion(versiones.find((v) => v.id === selector.value));
+    });
   }
-  mostrarVersion(versiones.find((v) => '#' + v.id === location.hash) || versiones[0]);
+  const versionDelEnlace = () => versiones.find((v) => '#' + v.id === location.hash) || versiones[0];
+  window.addEventListener('hashchange', () => mostrarVersion(versionDelEnlace()));
+  mostrarVersion(versionDelEnlace());
 }
 
 document.querySelectorAll('[role=tab]').forEach((t) => (t.onclick = () => pestana(t.id.slice(4))));

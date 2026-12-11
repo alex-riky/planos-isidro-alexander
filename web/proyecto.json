@@ -5,7 +5,7 @@
   "versiones": [
     {
       "id": "lucarna-continua",
-      "titulo": "01 · Lucarna continua",
+      "titulo": "Lucarna continua",
       "etiqueta": "Revisión 31 · completa",
       "subtitulo": "Cabaña tipo A con lucarna continua · 6.80 m de ancho, dos niveles",
       "revision": "Revisión 31 · 28 nov 2026",
@@ -228,23 +228,91 @@
     },
     {
       "id": "lucarna-planta-baja",
-      "titulo": "02 · Lucarna solo en planta baja",
-      "etiqueta": "Plan B · pendiente",
-      "subtitulo": "Cabaña tipo A con lucarna solo en planta baja (Plan B)",
-      "revision": "Pendiente",
-      "modelos": [],
-      "planos": [
+      "titulo": "Lucarna solo primera planta",
+      "subtitulo": "Cabaña tipo A con lucarna solo en planta baja",
+      "revision": "Plan B · R23",
+      "modelos": [
         {
-          "titulo": "Lucarna solo en planta baja",
-          "archivo": "02_Lucarna_planta_baja/PENDIENTE.txt",
-          "pendiente": true,
-          "detalle": "Pendiente: los planos de esta versión todavía no están en la carpeta 02_Lucarna_planta_baja."
+          "id": "planta-baja",
+          "titulo": "Planta baja",
+          "archivo": "web/modelos/plan-b-planta-baja.glb",
+          "portada": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/03_Planta_baja.png"
+        },
+        {
+          "id": "dos-plantas",
+          "titulo": "Dos plantas sin techo",
+          "archivo": "web/modelos/plan-b-dos-plantas.glb",
+          "portada": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/02_Ambas_plantas.png"
+        },
+        {
+          "id": "completo",
+          "titulo": "Cabaña completa",
+          "archivo": "web/modelos/plan-b-completo.glb",
+          "portada": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/01_Exterior.png"
         }
       ],
-      "fotos": [],
-      "video": null,
-      "pendiente": "La carpeta 02_Lucarna_planta_baja todavía no tiene modelo, planos ni fotos. Cuando se agreguen, aparecen aquí.",
-      "nota_pendiente": "02_Lucarna_planta_baja/PENDIENTE.txt"
+      "planos": [
+        {
+          "titulo": "Planos y vistas · Plan B R23",
+          "detalle": "Láminas de la opción con lucarna solo en planta baja.",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/Cabana_plan_B_R23_planos_y_vistas.pdf"
+        }
+      ],
+      "fotos": [
+        {
+          "titulo": "Primera planta sin techo",
+          "archivo": "02_Lucarna_planta_baja/Vistas/01_Primera_planta_sin_techo.jpeg"
+        },
+        {
+          "titulo": "Planta alta con primera planta",
+          "archivo": "02_Lucarna_planta_baja/Vistas/02_Planta_alta_con_primera_planta.jpeg"
+        },
+        {
+          "titulo": "Perfiles de cubierta",
+          "archivo": "02_Lucarna_planta_baja/Vistas/03_Perfiles_de_cubierta.jpeg"
+        },
+        {
+          "titulo": "Cubierta parcial y lucarna",
+          "archivo": "02_Lucarna_planta_baja/Vistas/04_Cubierta_parcial_y_lucarna.jpeg"
+        },
+        {
+          "titulo": "Exterior frente y lucarna",
+          "archivo": "02_Lucarna_planta_baja/Vistas/05_Exterior_frente_y_lucarna.jpeg"
+        },
+        {
+          "titulo": "Exterior posterior",
+          "archivo": "02_Lucarna_planta_baja/Vistas/06_Exterior_posterior.jpeg"
+        },
+        {
+          "titulo": "Lavanderia",
+          "archivo": "02_Lucarna_planta_baja/Vistas/07_Lavanderia.jpeg"
+        },
+        {
+          "titulo": "Paso comun y suite",
+          "archivo": "02_Lucarna_planta_baja/Vistas/08_Paso_comun_y_suite.jpeg"
+        },
+        {
+          "titulo": "Rack en planta alta",
+          "archivo": "02_Lucarna_planta_baja/Vistas/09_Rack_en_planta_alta.jpeg"
+        },
+        {
+          "titulo": "Sala y TV",
+          "archivo": "02_Lucarna_planta_baja/Vistas/10_Sala_y_TV.jpeg"
+        },
+        {
+          "titulo": "Fachada frontal",
+          "archivo": "02_Lucarna_planta_baja/Vistas/11_Fachada_frontal.jpeg"
+        },
+        {
+          "titulo": "Escalera con dos descansos",
+          "archivo": "02_Lucarna_planta_baja/Vistas/12_Escalera_con_dos_descansos.jpeg"
+        },
+        {
+          "titulo": "Paso bajo segundo descanso",
+          "archivo": "02_Lucarna_planta_baja/Vistas/13_Paso_bajo_segundo_descanso.jpeg"
+        }
+      ],
+      "video": null
     }
   ]
 }

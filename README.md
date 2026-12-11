@@ -1,6 +1,9 @@
 # Planos Isidro Alexander
 
-Cabaña tipo A. Carpeta 01: lucarna continua (REV31). Carpeta 02: lucarna solo en planta baja (pendiente).
+Cabaña tipo A con dos opciones en el selector del visor:
+
+- **Lucarna continua** — revisión 31.
+- **Lucarna solo primera planta** — Plan B R23, con el PDF, las vistas y el modelo reconstruido.
 
 Página para ver el modelo 3D, los planos y las fotos: https://alex-riky.github.io/planos-isidro-alexander/
 

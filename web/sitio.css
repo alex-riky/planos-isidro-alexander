@@ -63,12 +63,9 @@ dialog figcaption{color:#fff;margin-top:8px}
 .grupo:first-child{margin-top:0}
 .tarjeta.pendiente{background:#fbf7ee;border-style:dashed}
 .aviso-viejo{margin:0 0 12px;padding:10px 14px;border:1px dashed var(--linea);border-radius:var(--radio);background:#fbf7ee;color:var(--suave);font-size:.92rem}
-.versiones{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:4px clamp(16px,4vw,40px) 0;padding:6px;background:#e9e4d8;border-radius:18px}
-.version{border:0;background:transparent;border-radius:13px;padding:10px 14px;text-align:left;display:flex;flex-direction:column;gap:2px}
-.version b{font-size:1rem}
-.version small{color:var(--suave);font-size:.82rem}
-.version[aria-pressed=true]{background:var(--blanco);box-shadow:0 2px 8px #0001}
-.version[aria-pressed=true] b{color:var(--acento)}
+.versiones{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:4px clamp(16px,4vw,40px) 0;padding:10px 14px;background:#e9e4d8;border-radius:18px}
+.versiones label{font-weight:700}
+.versiones select{font:inherit;max-width:100%;min-height:44px;padding:8px 12px;border:1px solid #857e70;border-radius:10px;background:var(--blanco);color:inherit}
 .vacio-caja{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:48px 20px;border:2px dashed var(--linea);border-radius:var(--radio);background:#fbf7ee;color:var(--suave)}
 .vacio-caja span{font-size:2rem}
 .vacio-caja p{margin:0;max-width:520px}
