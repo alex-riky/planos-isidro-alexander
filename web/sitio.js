@@ -4,6 +4,65 @@
 const $ = (s) => document.querySelector(s);
 const visor = $('#visor');
 let fotos = [], fotoActual = 0;
+const marcas = [
+  { titulo: 'Guardado seguro', color: '#5e472e',
+    continua: [[5.55, -1.65, 1.65], 'Gabinete exterior en el lado derecho de la terraza frontal.'],
+    plantaBaja: [[5.4, -1.65, 1.65], 'Gabinete exterior en el lado derecho de la terraza frontal.'] },
+  { titulo: 'Gas', color: '#8a3b13',
+    continua: [[.6, -1.75, 1.45], 'GAS1 · Espacio previsto para el cilindro en el módulo exterior izquierdo.'],
+    plantaBaja: [[.6, -1.55, 1.45], 'El modelo R23 representa un módulo común de gas y respaldo. La ubicación del cilindro dentro de ese módulo está pendiente.'] },
+  { titulo: 'Respaldo eléctrico', color: '#66408b',
+    continua: [[.85, -.6, 1.45], 'RB1 · Espacio previsto para el respaldo eléctrico en el módulo exterior izquierdo.'],
+    plantaBaja: [[.6, -1.55, 1.45], 'El modelo R23 representa un módulo común de gas y respaldo. La ubicación de los equipos eléctricos dentro de ese módulo está pendiente.'] },
+  { titulo: 'Reserva de agua', color: '#155f87',
+    continua: [[3, 8.9, .03], 'Dos depósitos bajo los sofás posteriores, uno a cada lado.'],
+    plantaBaja: [[3, 8.875, .03], 'Dos espacios previstos para depósitos en el tramo posterior, uno a cada lado.'] },
+];
+
+function limpiarMarca() {
+  visor.querySelectorAll('.reserva-punto').forEach(punto => punto.remove());
+  $('#marcadores').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  $('#detalle-reserva').textContent = 'Selecciona un rótulo para localizarlo en el modelo.';
+}
+
+function mostrarMarcas(version) {
+  limpiarMarca();
+  $('#marcadores').replaceChildren();
+  $('#reservas').hidden = !version.modelos.length;
+  const clave = version.id === 'lucarna-planta-baja' ? 'plantaBaja' : 'continua';
+  for (const [i, marca] of marcas.entries()) {
+    const boton = document.createElement('button');
+    boton.type = 'button';
+    boton.textContent = marca.titulo;
+    boton.style.setProperty('--marca', marca.color);
+    boton.setAttribute('aria-pressed', 'false');
+    boton.onclick = () => {
+      const estabaActiva = boton.getAttribute('aria-pressed') === 'true';
+      limpiarMarca();
+      if (estabaActiva) {
+        visor.cameraTarget = 'auto auto auto';
+        visor.cameraOrbit = '-35deg 60deg auto';
+        return;
+      }
+      const [[x, y, z], detalle] = marca[clave];
+      const posiciones = i === 3 ? [.93, 5.07] : [x];
+      for (const [j, puntoX] of posiciones.entries()) {
+        const etiqueta = document.createElement('span');
+        etiqueta.className = 'reserva-punto';
+        etiqueta.slot = 'hotspot-reserva-' + j;
+        etiqueta.dataset.position = `${puntoX}m ${z}m ${-y}m`;
+        etiqueta.style.setProperty('--marca', marca.color);
+        etiqueta.textContent = i === 3 ? `Depósito ${j + 1}` : marca.titulo;
+        visor.append(etiqueta);
+      }
+      visor.cameraTarget = `${x}m ${z}m ${-y}m`;
+      visor.cameraOrbit = i === 3 ? '150deg 48deg 17m' : '-30deg 62deg 17m';
+      boton.setAttribute('aria-pressed', 'true');
+      $('#detalle-reserva').textContent = detalle;
+    };
+    $('#marcadores').append(boton);
+  }
+}
 
 function pestana(id) {
   document.querySelectorAll('[role=tab]').forEach((t) => {
@@ -15,11 +74,13 @@ function pestana(id) {
 }
 
 function elegirModelo(m) {
+  limpiarMarca();
   document.querySelectorAll('.etapa').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === m.id)));
   $('#cargando').hidden = false;
   $('#porcentaje').textContent = '0%';
   visor.src = m.archivo;
   visor.poster = m.portada;
+  visor.cameraTarget = 'auto auto auto';
   visor.cameraOrbit = '-35deg 60deg auto';
   $('#descargar').href = m.archivo;
 }
@@ -82,6 +143,7 @@ function mostrarVersion(v) {
   $('#etapas').replaceChildren();
   $('#sin-modelo').replaceChildren();
   const hayModelos = v.modelos.length > 0;
+  mostrarMarcas(v);
   document.querySelector('.visor').hidden = !hayModelos;
   $('.ayuda').hidden = !hayModelos;
   for (const m of v.modelos) {

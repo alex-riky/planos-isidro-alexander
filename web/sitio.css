@@ -66,6 +66,12 @@ dialog figcaption{color:#fff;margin-top:8px}
 .versiones{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:4px clamp(16px,4vw,40px) 0;padding:10px 14px;background:#e9e4d8;border-radius:18px}
 .versiones label{font-weight:700}
 .versiones select{font:inherit;max-width:100%;min-height:44px;padding:8px 12px;border:1px solid #857e70;border-radius:10px;background:var(--blanco);color:inherit}
+.reservas{margin:0 0 12px;padding:10px 12px;border:1px solid var(--linea);border-radius:12px;background:var(--blanco)}
+#marcadores{display:flex;gap:8px;flex-wrap:wrap}
+#marcadores button{min-height:44px;border:1px solid var(--marca);border-radius:8px;padding:7px 10px;color:var(--marca);background:#fff;font:inherit;font-weight:650}
+#marcadores button[aria-pressed=true]{background:var(--marca);color:#fff}
+#detalle-reserva{margin:8px 0 0;font-size:.9rem}
+.reserva-punto{white-space:nowrap;color:#fff;background:var(--marca);border:2px solid white;border-radius:7px;padding:5px 9px;font:inherit;font-weight:700;box-shadow:0 2px 6px #0004;pointer-events:none}
 .vacio-caja{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:48px 20px;border:2px dashed var(--linea);border-radius:var(--radio);background:#fbf7ee;color:var(--suave)}
 .vacio-caja span{font-size:2rem}
 .vacio-caja p{margin:0;max-width:520px}
