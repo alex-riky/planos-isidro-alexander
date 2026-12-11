@@ -1,6 +1,6 @@
 # Planos Isidro Alexander
 
-Cabaña tipo A con lucarna continua · 6.80 m de ancho, dos niveles.
+Cabaña tipo A · versión con lucarna continua (02: lucarna solo en planta baja, pendiente).
 
 Página para ver el modelo 3D, los planos y las fotos: https://alex-riky.github.io/planos-isidro-alexander/
 

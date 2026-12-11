@@ -1,6 +1,6 @@
 {
   "titulo": "Planos Isidro Alexander",
-  "subtitulo": "Cabaña tipo A con lucarna continua · 6.80 m de ancho, dos niveles",
+  "subtitulo": "Cabaña tipo A · versión con lucarna continua (02: lucarna solo en planta baja, pendiente)",
   "revision": "Revisión 31 · 28 nov 2026",
   "nota": "Anteproyecto coordinado, no ejecutivo. Estructura, gas, cableado y equipos deben validarse antes de construir.",
   "repositorio": "https://github.com/alex-riky/planos-isidro-alexander",
@@ -31,6 +31,9 @@
     }
   ],
   "planos": [
+    {
+      "grupo": "01 · Lucarna continua (REV31)"
+    },
     {
       "titulo": "Planos completos actualizados",
       "archivo": "01_Lucarna_continua/REV31/Cabana_planos_actualizados_REV31.pdf",
@@ -65,6 +68,15 @@
       "titulo": "Control de luz principal (three-way)",
       "archivo": "01_Lucarna_continua/REV31/laminas/Control_principal_three_way.pdf",
       "detalle": "1 página · PDF 4 KB"
+    },
+    {
+      "grupo": "02 · Lucarna solo en planta baja (Plan B)"
+    },
+    {
+      "titulo": "Lucarna solo en planta baja",
+      "archivo": "02_Lucarna_planta_baja/PENDIENTE.txt",
+      "pendiente": true,
+      "detalle": "Pendiente: los planos y el modelo de esta versión todavía no están en la carpeta."
     }
   ],
   "fotos": [
@@ -217,5 +229,6 @@
       "archivo": "01_Lucarna_continua/REV31/vistas/MEP05_Coordinadas.jpg"
     }
   ],
-  "video": "01_Lucarna_continua/REV31/Cabana_recorrido_y_vistas_REV31.mp4"
+  "video": "01_Lucarna_continua/REV31/Cabana_recorrido_y_vistas_REV31.mp4",
+  "aviso_modelo": "Estos modelos son de la versión 01 · Lucarna continua. La versión 02 · Lucarna solo en planta baja está pendiente: aún no tiene modelo ni planos."
 }
