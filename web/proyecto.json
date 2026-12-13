@@ -236,26 +236,56 @@
           "id": "planta-baja",
           "titulo": "Planta baja",
           "archivo": "web/modelos/plan-b-planta-baja.glb",
-          "portada": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/03_Planta_baja.png"
+          "portada": "web/modelos/plan-b-planta-baja.webp"
         },
         {
           "id": "dos-plantas",
           "titulo": "Dos plantas sin techo",
           "archivo": "web/modelos/plan-b-dos-plantas.glb",
-          "portada": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/02_Ambas_plantas.png"
+          "portada": "web/modelos/plan-b-dos-plantas.webp"
         },
         {
           "id": "completo",
           "titulo": "Cabaña completa",
           "archivo": "web/modelos/plan-b-completo.glb",
-          "portada": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/01_Exterior.png"
+          "portada": "web/modelos/plan-b-completo.webp"
         }
       ],
       "planos": [
         {
-          "titulo": "Planos y vistas · Plan B R23",
-          "detalle": "Láminas de la opción con lucarna solo en planta baja.",
-          "archivo": "02_Lucarna_planta_baja/Planos_PDF/Cabana_plan_B_R23_planos_y_vistas.pdf"
+          "titulo": "Planos completos · Plan B R23",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/Cabana_plan_B_R23_planos_y_vistas.pdf",
+          "detalle": "Juego completo · 42 páginas · PDF 3.2 MB"
+        },
+        {
+          "titulo": "Arquitectura",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/laminas/Arquitectura_PlanB_R23.pdf",
+          "detalle": "Cambios R23, plantas, baño, lavandería, cortes, alzados, gabinetes, escalera y lucarna · 11 páginas · PDF 73 KB"
+        },
+        {
+          "titulo": "Estructura",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/laminas/Estructura_PlanB_R23.pdf",
+          "detalle": "Criterio estructural y bases elevadas · 1 página · PDF 10 KB"
+        },
+        {
+          "titulo": "Instalaciones",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/laminas/Instalaciones_PlanB_R23.pdf",
+          "detalle": "Electricidad, red y lavandería, agua y drenaje, gas y energía · 4 páginas · PDF 45 KB"
+        },
+        {
+          "titulo": "Vanos, carpintería y acabados",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/laminas/Vanos_y_acabados_PlanB_R23.pdf",
+          "detalle": "Ventanas, puertas y acabados · 1 página · PDF 5 KB"
+        },
+        {
+          "titulo": "Vistas del modelo",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/laminas/Vistas_PlanB_R23.pdf",
+          "detalle": "Vistas 3D de Blender del plan B R23 · 13 páginas · PDF 3.0 MB"
+        },
+        {
+          "titulo": "Materiales, estructura y compras",
+          "archivo": "02_Lucarna_planta_baja/Planos_PDF/laminas/Materiales_y_compras_PlanB_R23.pdf",
+          "detalle": "Anexo de referencia histórica: precios sin actualizar, no es plano vigente · 12 páginas · PDF 0.1 MB"
         }
       ],
       "fotos": [
@@ -284,11 +314,11 @@
           "archivo": "02_Lucarna_planta_baja/Vistas/06_Exterior_posterior.jpeg"
         },
         {
-          "titulo": "Lavanderia",
+          "titulo": "Lavandería",
           "archivo": "02_Lucarna_planta_baja/Vistas/07_Lavanderia.jpeg"
         },
         {
-          "titulo": "Paso comun y suite",
+          "titulo": "Paso común y suite",
           "archivo": "02_Lucarna_planta_baja/Vistas/08_Paso_comun_y_suite.jpeg"
         },
         {
@@ -310,9 +340,21 @@
         {
           "titulo": "Paso bajo segundo descanso",
           "archivo": "02_Lucarna_planta_baja/Vistas/13_Paso_bajo_segundo_descanso.jpeg"
+        },
+        {
+          "titulo": "Modelo reconstruido · exterior",
+          "archivo": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/01_Exterior.png"
+        },
+        {
+          "titulo": "Modelo reconstruido · ambas plantas",
+          "archivo": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/02_Ambas_plantas.png"
+        },
+        {
+          "titulo": "Modelo reconstruido · planta baja",
+          "archivo": "02_Lucarna_planta_baja/Vistas_modelo_reconstruido/03_Planta_baja.png"
         }
       ],
-      "video": null
+      "video": "02_Lucarna_planta_baja/Video/Cabana_plan_B_R23_vistas.mp4"
     }
   ]
 }
